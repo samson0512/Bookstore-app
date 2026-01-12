@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Confirmed</title>
+    <link rel="stylesheet" href="order-success.css">
+</head>
+<body>
+
+<header>
+    <div class="header-content">
+        <a href="index.html" class="logo-link">
+            <img src="images/book-logo.png" alt="BookHub Logo" class="logo-icon">
+            <h1>BookHub</h1>
+        </a>
+    </div>
+</header>
+
+<div class="success-container">
+    <div class="success-card">
+        <div class="icon">🎉</div>
+        <h1>Order Confirmed!</h1>
+        <p class="message">
+            Thank you for your purchase.<br>
+            Your order ID is <strong id="orderId">#3</strong>
+        </p>
+
+        <a href="index.html" class="btn">Continue Shopping</a>
+    </div>
+</div>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const id = params.get("id");
+  if (id) {
+    document.getElementById("orderId").innerText = `#${id}`;
+  }
+</script>
+
+</body>
+</html>
